@@ -12,7 +12,7 @@ public class TicketService {
     public TicketService(TicketRepository ticketRepository) {
         this.ticketRepository = ticketRepository;
     }
-
+//11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
     public Ticket buyTicket(Session session, int seatNumber) {
         log.info("Booking ticket request: sessionId={}, seatNumber={}", session.getId(), seatNumber);
 
