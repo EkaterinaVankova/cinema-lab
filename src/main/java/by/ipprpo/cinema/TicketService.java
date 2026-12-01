@@ -6,7 +6,6 @@ import org.slf4j.LoggerFactory;
 public class TicketService {
 
     private static final Logger log = LoggerFactory.getLogger(TicketService.class);
-    // Очень длинный комментарий для проверки падения этапа Static Analysis в Jenkins при превышении лимита длины строки в 120 символов
     private final TicketRepository ticketRepository;
     private int nextTicketId = 1;
 
