@@ -35,7 +35,6 @@ public class TicketServiceTest {
                 () -> service.buyTicket(session, 5)
         );
     }
-
     @Test
     void unavailableSeat() {
         Movie movie = new Movie(1, "Интерстеллар");
