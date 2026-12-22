@@ -1,4 +1,8 @@
-﻿target/
+target/
 .idea/
 *.iml
 .vscode/
+.env
+.env.local
+/config/local.properties
+/config/secrets.properties
